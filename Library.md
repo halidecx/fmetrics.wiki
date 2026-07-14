@@ -1,5 +1,3 @@
-# Library
-
 `fmetrics` exposes a C ABI shared by two frontends:
 - C API declared in `fmetrics.h` (linked via `libfmetrics.a`)
 - Zig API exported by the `fmetrics` Zig module.
