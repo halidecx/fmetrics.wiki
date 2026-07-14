@@ -1,3 +1,7 @@
+The purpose of this library is faster perceptual image & video fidelity metrics. Traditional metrics like [PSNR](https://codecs.wiki/docs/metrics/PSNR) & [SSIM](https://codecs.wiki/docs/metrics/SSIM) that aren't as perceptually valuable are already very fast; this is due in large part to insurmountable algorithmic realities, but better metrics don't have to be *so* much slower. [VMAF v1: Good Is Not Good Enough](https://netflixtechblog.com/vmaf-v1-good-is-not-good-enough-60d7e4244ea8) from Netflix shows us that existing metrics can become simultaneously more perceptually valuable as well as faster.
+
+Our first foray into this domain was with [fcvvdp](https://github.com/halidecx/fcvvdp), and due to that project's success we decided to bring gains to other metrics through similar efforts. Now, metrics like IW-SSIM (which [topped the charts on the JPEG AIC-3 dataset](https://arxiv.org/pdf/2509.13150), second only to CVVDP) are up to 12x faster than they used to be, unlocking completely new use cases without any dedicated hardware necessary.
+
 ## Reference Comparisons
 
 We test against the reference implementations of the metrics we implement to verify correctness and speed gains. Reference metric implementations tested include:
