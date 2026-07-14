@@ -58,4 +58,4 @@ Speed testing was done on a stock Core i7-13700K with 3840x2160 source & distort
 
 > \*\*Note: MS-SSIM comparison isn't fair, as libvmaf has to compute other metrics in the filterchain alongside MS-SSIM.
 
-*Numbers last updated: 5f1ef3c*
+Numbers last updated: 5f1ef3c
