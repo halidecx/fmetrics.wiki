@@ -32,7 +32,7 @@ Speed testing was done on a stock Core i7-13700K with 3840x2160 source & distort
 
 ### Speed (ms)
 
-| metric                | ms (reference) | ms (fmetrics) | difference (%) |
+| Metric                | ms (reference) | ms (fmetrics) | Difference (%) |
 | --------------------- | -------------- | ------------- | -------------- |
 | butteraugli (p3 i203) | 4110           | 2010          | 104.5% faster  |
 | fcvvdp*               | 1060           | 1060          | 0.00%          |
@@ -46,7 +46,7 @@ Speed testing was done on a stock Core i7-13700K with 3840x2160 source & distort
 
 ### RAM Usage (MB)
 
-| metric                | MB (reference) | MB (fmetrics) | difference (%) |
+| Metric                | MB (reference) | MB (fmetrics) | Difference (%) |
 | --------------------- | -------------- | ------------- | -------------- |
 | butteraugli (p3 i203) | 2440           | 1670          | -31.56%        |
 | fcvvdp*               | 1600           | 1600          | 0.00%          |
