@@ -2,4 +2,6 @@ Welcome to the fmetrics wiki!
 
 - [[Compilation|Compilation]]
 - [[Library|Library]]
-   - [[C Library|Library#c-library-usage]]
+   - [[Common|Library#common]]
+   - [[C Library Usage|Library#c-library-usage]]
+   - [[Zig Library Usage|Library#zig-library-usage]]
