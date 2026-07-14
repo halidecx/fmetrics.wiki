@@ -1,5 +1,6 @@
 Welcome to the fmetrics wiki!
 
+- [[About|About]]
 - [[Compilation|Compilation]]
 - [[Library|Library]]
    - [[Common|Library#common]]
