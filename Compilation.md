@@ -5,7 +5,7 @@ Compilation requires [Zig](https://ziglang.org/) & a macOS, Linux, or Unix-like 
 Standard fast build:
 
 ```sh
-zig build --release=fast -Dflto=true
+zig build --release=fast
 ```
 
 For the best performing binary, enable FLTO:
