@@ -1,5 +1,3 @@
-## Python
-
 Install the Python bindings from PyPI:
 
 ```sh
