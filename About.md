@@ -21,7 +21,7 @@ Speed testing was done on a stock Core i7-13700K with 3840x2160 source & distort
 | Metric                 | SRCC (reference) | SRCC (fmetrics) | Difference (%) |
 | ---------------------- | ---------------- | --------------- | -------------- |
 | butteraugli (p3 i203)* | 0.7929           | 0.7863          | -0.83%         |
-| fcvvdp**               | 0.8274           | 0.8286          | +0.15%         |
+| fcvvdp**               | 0.8274           | 0.8353          | +0.96%         |
 | iw_ssim                | n/a              | 0.7925          | +0.00%         |
 | ms_ssim                | 0.7845           | 0.8048          | +2.59%         |
 | ssimulacra2            | 0.8916           | 0.8910          | -0.07%         |
