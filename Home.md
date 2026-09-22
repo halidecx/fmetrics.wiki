@@ -7,3 +7,4 @@ Welcome to the fmetrics wiki!
    - [[C Library Usage|Library#c-library-usage]]
    - [[Zig Library Usage|Library#zig-library-usage]]
    - [[Notes|Library#Notes]]
+- [[Python|Python]]
